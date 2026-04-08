@@ -1,0 +1,7 @@
+{
+  "name": "Defensa del Consumidor - Ventanilla de Reclamos",
+  "description": "Sistema de gestión de reclamos y expedientes para Defensa del Consumidor con CRM administrativo, agenda de audiencias y reportes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
